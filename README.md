@@ -1,6 +1,10 @@
 # SteamHourBoost Discord Bot
 
-Differences from the original is that I completely removed the user's license and the bot can be used right away without any registration.
+**Differences from the original is that I completely removed the user's license and added a change password option.**
+
+**It should be for personal use and not for profit.**
+
+Based on [dimaslesmana/steamhourboost-discord](https://github.com/dimaslesmana/steamhourboost-discord).
 
 A Discord bot for boosting Steam playtime hours 24/7 using slash commands. Manage multiple Steam accounts, configure App IDs and online status, handle Steam Guard authentication (phone approval, code entry, or `shared_secret`), and automatically resume boosts on bot restart.
 
@@ -110,9 +114,3 @@ After creating `.env`, run the numbered scripts in order:
 - **Steam Guard approval:** When starting an account without a `shared_secret`, you can either tap **Approve** in the Steam Mobile App on your phone or enter the code with `/boost steam-guard`.
 - **Steam login username:** Always use your Steam account login ID (not your profile nickname) in `/boost add`.
 - **Game ID Fetcher**: https://github.com/aimbutter/hourboost_gamefetch
-
----
-
-## License
-
-ISC — Based on [dimaslesmana/steamhourboost-discord](https://github.com/dimaslesmana/steamhourboost-discord).
