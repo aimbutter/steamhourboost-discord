@@ -1,5 +1,7 @@
 # SteamHourBoost Discord Bot
 
+Differences from the original is that I completely removed the user's license and the bot can be used right away without any registration.
+
 A Discord bot for boosting Steam playtime hours 24/7 using slash commands. Manage multiple Steam accounts, configure App IDs and online status, handle Steam Guard authentication (phone approval, code entry, or `shared_secret`), and automatically resume boosts on bot restart.
 
 ---
