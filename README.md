@@ -30,12 +30,10 @@ Copy `.env.example` to `.env` and fill in your values:
 
 | Variable | Description |
 | --- | --- |
-| `NODE_ENV` | `development` (allows server & DM commands) or `production` (restricts slash commands to **DMs only**) |
 | `CRYPTO_SECRET_KEY` | Secret key used to encrypt Steam credentials (32+ random characters recommended) |
 | `DISCORD_CLIENT_ID` | Your Discord application's Client ID |
 | `DISCORD_BOT_TOKEN` | Your Discord bot's Token |
 | `DISCORD_GUILD_ID` | Discord server ID used for guild command deployment (`npm run deploy-commands-guild`) |
-| `DATABASE_URL` | Prisma SQLite path (default: `"file:../db/steamhourboost_discord.db"`) |
 
 ### 2. Install & Initialize
 
@@ -70,8 +68,6 @@ After creating `.env`, run the numbered scripts in order:
    ```bash
    npm start
    ```
-   - Development (auto-restart via `nodemon`): `npm run dev`
-   - Production (PM2): `npm run pm2:prod`
 
 ---
 
@@ -111,6 +107,7 @@ After creating `.env`, run the numbered scripts in order:
 
 - **Steam Guard approval:** When starting an account without a `shared_secret`, you can either tap **Approve** in the Steam Mobile App on your phone or enter the code with `/boost steam-guard`.
 - **Steam login username:** Always use your Steam account login ID (not your profile nickname) in `/boost add`.
+- **Game ID Fetcher**: https://github.com/aimbutter/hourboost_gamefetch
 
 ---
 
