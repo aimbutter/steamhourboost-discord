@@ -1,6 +1,6 @@
 # SteamHourBoost Discord Bot
 
-**Differences from the original is that I completely removed the user's license and added a change password option.**
+**Differences from the original are: completely removed the user's license and added a change password option.**
 
 **It should be for personal use and not for profit.**
 
