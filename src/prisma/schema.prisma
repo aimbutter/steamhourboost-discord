@@ -1,0 +1,27 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model SteamAccounts {
+  id             String   @id @default(cuid())
+  discordOwnerId String
+  isRunning      Boolean  @default(false)
+  username       String   @unique
+  password       String
+  sharedSecret   String
+  refreshToken   Bytes
+  onlineStatus   Boolean  @default(true)
+  games          Bytes
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@map("steam_accounts")
+}

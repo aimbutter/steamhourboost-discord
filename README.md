@@ -17,11 +17,10 @@ This is my fun project. I don't recommend using it on a large scale or even mone
 2. Run **`npm install`**.
 3. Run **`npx prisma db push`** to deploy the Prisma schema to the database without using migrations. [Read more](https://www.prisma.io/docs/reference/api-reference/command-reference#db-push).
    - You can use **`npx prisma migrate deploy`** to deploy existing migrations history to the database. [Read more](https://www.prisma.io/docs/reference/api-reference/command-reference#migrate-deploy).
-4. Run **`npx prisma db seed`** to populate the database with the License type and License code example. [Read more](https://www.prisma.io/docs/guides/database/seed-database).
-5. Run **`npx prisma generate`** to generate the Prisma Client. [Read more](https://www.prisma.io/docs/concepts/components/prisma-client/working-with-prismaclient/generating-prisma-client).
-6. Run **`npm run deploy-commands-global`** to register the Discord slash commands globally.
+4. Run **`npx prisma generate`** to generate the Prisma Client. [Read more](https://www.prisma.io/docs/concepts/components/prisma-client/working-with-prismaclient/generating-prisma-client).
+5. Run **`npm run deploy-commands-global`** to register the Discord slash commands globally.
    - You may want to use **`npm run deploy-commands-guild`** to register the commands guild specific *(for development purposes)*. [Read more](https://discordjs.guide/creating-your-bot/command-deployment.html).
-7. Run **`npm start`** to start the bot.
+6. Run **`npm start`** to start the bot.
 
 ---
 
@@ -86,31 +85,14 @@ Remove specific Steam account.
 
 - `username` - **Required.** Steam account username.
 
----
-
-### User
-
-#### `/user info`
+#### `/boost changepwd`
 
 ```
-View user info.
+Change password for specific Steam account.
 ```
 
-#### `/user register`
-
-```
-Register your Discord account using license key.
-```
-
-- `license_key` - **Required.** License key to register.
-
-#### `/user change-license`
-
-```
-Change existing license key.
-```
-
-- `license_key` - **Required.** Your new license key.
+- `username` - **Required.** Steam account username.
+- `password` - **Required.** New Steam account password.
 
 ---
 
@@ -142,18 +124,3 @@ Configure the shared secret for specific Steam account to be used for Steam Guar
 
 - `username` - **Required.** Steam account username.
 - `shared_secret` - *Optional.* Steam account shared secret.
-
----
-
-### Admin
-
-The slash command in this section can only be used by the Discord admins *(bot creators)* specified in the **`.env`** file.
-
-#### `/admin license generate `
-
-```
-Generate new license key.
-```
-
-- `type` - **Required.** Type of license key to be created.
-- `amount` - **Required.** Amount of license key to be created.
